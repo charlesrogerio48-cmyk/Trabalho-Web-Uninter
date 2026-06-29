@@ -1,0 +1,504 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+
+}
+
+/* ==========================================
+   CABEÇALHO
+========================================== */
+
+header{
+
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#1e293b;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10%;
+    z-index:999;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.3);
+
+}
+
+.logo h1{
+
+    color:#38bdf8;
+    font-size:28px;
+
+}
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+    gap:30px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#38bdf8;
+
+}
+
+/* Botão tema */
+
+#tema{
+
+    background:#38bdf8;
+    border:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+#tema:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+   SEÇÕES
+========================================== */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:120px 0;
+
+}
+
+section h2{
+
+    font-size:36px;
+    color:#38bdf8;
+    margin-bottom:30px;
+
+}
+
+/* ==========================================
+   SOBRE
+========================================== */
+
+#sobre{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+
+}
+
+.foto{
+
+    flex:1;
+    text-align:center;
+
+}
+
+.foto img{
+
+    width:320px;
+    height:320px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:6px solid #38bdf8;
+
+    box-shadow:0 0 30px rgba(56,189,248,.35);
+
+}
+
+.texto{
+
+    flex:2;
+
+}
+
+.texto p{
+
+    margin-bottom:20px;
+
+}
+
+.texto ul{
+
+    margin-top:20px;
+    margin-left:20px;
+
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.card{
+
+    background:#1e293b;
+
+    margin-bottom:25px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.card h3{
+
+    color:#38bdf8;
+
+    margin-bottom:10px;
+
+}
+
+/* ==========================================
+   PORTFÓLIO
+========================================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+.projeto{
+
+    background:#1e293b;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.projeto:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px rgba(56,189,248,.3);
+
+}
+
+.projeto h3{
+
+    color:#38bdf8;
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================================
+   FORMULÁRIO
+========================================== */
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+input,
+textarea{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+}
+
+button{
+
+    padding:15px;
+
+    background:#38bdf8;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#0ea5e9;
+
+}
+
+#resultado{
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+}
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+footer{
+
+    background:#1e293b;
+
+    text-align:center;
+
+    padding:30px;
+
+    margin-top:80px;
+
+}
+
+/* ==========================================
+   TEMA CLARO
+========================================== */
+
+.light{
+
+    background:#f5f5f5;
+
+    color:#222;
+
+}
+
+.light header{
+
+    background:white;
+
+}
+
+.light footer{
+
+    background:white;
+
+}
+
+.light .card,
+.light .projeto{
+
+    background:white;
+
+    color:#222;
+
+}
+
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media(max-width:900px){
+
+header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+nav ul{
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+#sobre{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.foto img{
+
+    width:230px;
+    height:230px;
+
+}
+
+section h2{
+
+    text-align:center;
+
+}
+
+}
+
+.skills{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.skill p{
+
+    margin-bottom:8px;
+
+}
+
+.barra{
+
+    width:100%;
+
+    height:25px;
+
+    background:#ddd;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.barra div{
+
+    height:100%;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#38bdf8;
+
+    font-weight:bold;
+
+}
+
+.html{
+    width:85%;
+}
+
+.css{
+    width:80%;
+}
+
+.js{
+    width:70%;
+}
+
+.python{
+    width:85%;
+}
+
+.container{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+.container.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.foto img{
+
+    transition:.4s;
+
+}
+
+.foto img:hover{
+
+    transform:scale(1.08);
+
+}
+
+.projeto a{
+
+    color:#38bdf8;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
